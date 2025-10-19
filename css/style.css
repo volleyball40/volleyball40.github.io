@@ -1,0 +1,19 @@
+.hero-section{
+	height:50vh;
+	background-image: url("../img/volleysteam.jpg");
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center center;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+h1{
+	text-align: center;
+	color:#ff7c5e;
+	font-family:math italic;
+}
+.myimage{
+	width: 100%;
+}
